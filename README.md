@@ -5,10 +5,10 @@
 [![reward](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/tamadung/pettiest-line-20261206/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
 
 The pettiest thing a piece of software has ever done to a person, for the
-make.fun bounty. The program writes a single line (80 characters, 12 words)
+make.fun bounty. The program writes a single line (84 characters, 12 words)
 to `/output/entry.txt` and prints it:
 
-> My spellchecker underlined my own name for six years, then suggested 'Stranger'.
+> My spellchecker red-underlined my own name for six years, then suggested 'Stranger'.
 
 ## Run it
 
